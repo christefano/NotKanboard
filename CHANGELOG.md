@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.1.1
+
+Adding screenshots. No new functionality or bug fixes.
+
 ## v1.1.0
 
 - README and INSTALL rewritten

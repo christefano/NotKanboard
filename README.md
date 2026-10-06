@@ -3,6 +3,13 @@
 *NotKanboard* is a Kanboard plugin that helps whitelabel Kanboard. It replaces "Kanboard" in page titles, outgoing emails, and a few other places with whatever custom string you set in NotKanboard's `config.php` file (and optionally a `NotKanboard.config.json` file in Kanboard's `data/` directory).
 
 
+## Screenshot
+
+NotKanboard has no settings page, since its strings live in `config.php`. This comment notification email shows "NotKanboard" in the "From" name and three times in the footer.
+
+![A task comment email with NotKanboard in the From name and the footer](screenshots/comment-notification-email-with-notkanboard-in-from-name-and-footer.jpg)
+
+
 ## Quick start
 
 1. Extract `NotKanboard.zip` to `plugins/NotKanboard/` in the Kanboard install.
