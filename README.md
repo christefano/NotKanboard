@@ -12,8 +12,8 @@ NotKanboard has no settings page, since its strings live in `config.php`. This c
 
 ## Quick start
 
-1. Extract `NotKanboard.zip` to `plugins/NotKanboard/` in the Kanboard install.
-2. Edit `plugins/NotKanboard/config.php` (or copy [`NotKanboard.config.json`](NotKanboard.config.json) into Kanboard's `data/` directory and edit it there) and set each custom string. Delete or comment out a line to keep Kanboard's original string.
+1. Extract the release zip (`NotKanboard-v1.1.1.zip`) to `plugins/NotKanboard/` in the Kanboard install.
+2. Edit `plugins/NotKanboard/config.php` (or copy the example [`NotKanboard.config.json`](NotKanboard.config.json) into Kanboard's `data/` directory and edit the copy there) and set each custom string. Delete or comment out a line to keep Kanboard's original string.
 3. Reload PHP-FPM if opcache is on. `config.php` is cached like any PHP file, so edits don't show until it reloads.
 
 The config file defaults to "NotKanboard" and `https://notkanboard.org` as an example, so change those right away. [INSTALL.md](INSTALL.md) covers conflicts and keeping your custom strings through an update.
@@ -71,18 +71,27 @@ NotKanboard doesn't change any Kanboard core files or other plugin files. It rep
 TagAlong replaces the transports on NotKanboard's mail client after it loads, and NotifyMe reads `footer_name` and `product_url` for its own email footer.
 
 
-## Other plugins
-
-NotKanboard works with several other plugins by the same author:
-
-- [NotifyMe](https://github.com/christefano/NotifyMe) emails you about your own actions in a project, adds a vacation mode, notifies users of failed login attempts, and gives admins control of how many notifications are shown in the Notifications menu. Its email footer uses NotKanboard's name when both are installed.
-- [TagAlong](https://github.com/christefano/TagAlong) supercharges Kanboard email support by filtering autoreplies, email signatures, and quoted text from incoming mail, points Reply-To to the reply-by-email address, and adds a reply token to email subjects, so replies become task comments through [Mailmagik](https://github.com/creecros/Mailmagik/).
-
-
 ## Compatibility
 
 - Kanboard >= 1.2.20
 - No database changes
+
+
+## Other plugins
+
+NotKanboard works with several other plugins by the same author:
+
+- [BusyBee](https://github.com/christefano/BusyBee) adds one-click questions about your projects and tasks like "What is late?" and "Who's overloaded?" to the top of Kanboard's dashboard pages. [KanDo](https://github.com/christefano/KanDo) adds BusyBee's actions to its command modal.
+- [CommentTater](https://github.com/christefano/CommentTater) lets you update a task's fields while posting a comment and allow comments with task changes but without any text. [HmmYeah](https://github.com/christefano/HmmYeah) converts its *Update task* form's task time and estimates, too.
+- [DraftPunk](https://github.com/christefano/DraftPunk) is a Kanboard CMS that adds a home page and nested pages. Pages can be public or limited to logged-in users, groups, and projects, have their own URLs and revision histories, and can be locked from edits or archived (unpublished).
+- [FetchQuest](https://github.com/christefano/FetchQuest) makes Kanboard pages load faster using prefetch. Hover over a link to invisibly fetch the page in the background, and click the link to swap it in without a full reload.
+- [HmmYeah](https://github.com/christefano/HmmYeah) lets you enter task time and estimates as hours and minutes. By default, Kanboard uses decimal hours, and *HmmYeah* converts time entries entered as `1h 25m` or `1:25` into `1.42` on the fly.
+- [KanDo](https://github.com/christefano/KanDo) adds a command modal to Kanboard. Press Cmd-K / Ctrl-K to open KanDo, type a few letters to find tasks, projects, and pages. Other plugins (like [SortaFolders](https://github.com/christefano/SortaFolders) and [TimeLord](https://github.com/christefano/TimeLord)) can add their own commands.
+- [LoveTheme](https://github.com/christefano/LoveTheme) is an appearance switcher that brings a variety of modern layouts and themes to Kanboard. It also adds support for custom favicons, site logos, and login page styling, and it has a [Customizer](https://github.com/creecros/Customizer) import option, too.
+- [NotifyMe](https://github.com/christefano/NotifyMe) emails you about your own actions in a project, adds a vacation mode, notifies users of failed login attempts, and gives admins control of how many notifications are shown in the Notifications menu.
+- [SortaFolders](https://github.com/christefano/SortaFolders) lets admins and project managers sort projects into folders, add folder notes and descriptions, set a global folder icon, change the term used for "Folders" to Portfolios, Project groups, Spaces, etc., and grant access to users and groups who are in a project to other projects in the same folder.
+- [TagAlong](https://github.com/christefano/TagAlong) extends [Mailmagik](https://github.com/creecros/Mailmagik) and groups every email about one task into one email thread, points Reply-To to the reply-by-email address, allows Kanboard admins to customize the email subject format, and can filter autoreplies (like out-of-office messages), email signatures, and quoted text out of incoming emails.
+- [TimeLord](https://github.com/christefano/TimeLord) lets you log time on tasks without leaving the current page. Use its modal dialog to find a task and enter time and estimates. You can also undo an entry and see what you logged lately. [KanDo](https://github.com/christefano/KanDo) adds TimeLord's actions to its command modal.
 
 
 ## License

@@ -2,7 +2,11 @@
 
 ## v1.1.1
 
+- The README's *Other plugins* section lists DraftPunk, HmmYeah, KanDo, LoveTheme, and TimeLord.
+- README and INSTALL name the release zip (`NotKanboard-v1.1.1.zip`)
+- Tested up to Kanboard 1.2.58.
 Adding screenshots. No new functionality or bug fixes.
+- README and INSTALL call `NotKanboard.config.json` an example to copy into `data/`, which is the only place NotKanboard reads it from
 
 ## v1.1.0
 
@@ -17,7 +21,6 @@ Adding screenshots. No new functionality or bug fixes.
 - A key left out of `config.php` shows Kanboard's default string in the reader's language
 - The task notification footer skips the board link when the task has no `project_id`
 - The password reset link is now clickable
-- 
 
 ## v1.0.0
 
